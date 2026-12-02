@@ -1,0 +1,29 @@
+{
+  "title": "SentinelOps Microservice Observability",
+  "uid": "sentinelops-overview",
+  "schemaVersion": 39,
+  "version": 1,
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Demo Service CPU %",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "targets": [{ "expr": "demo_service_cpu_percent", "refId": "A" }]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "IsolationForest Anomaly Score",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "targets": [{ "expr": "sentinelops_latest_anomaly_score", "refId": "A" }]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Demo Request Rate by Status",
+      "gridPos": { "h": 8, "w": 24, "x": 0, "y": 8 },
+      "targets": [{ "expr": "rate(demo_http_requests_total[1m])", "refId": "A" }]
+    }
+  ]
+}

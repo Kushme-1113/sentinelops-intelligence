@@ -1,0 +1,41 @@
+[project]
+name = "sentinelops-intelligence"
+version = "1.0.0"
+description = "AI-powered application observability, ML anomaly detection, and incident intelligence platform"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0,<1.0.0",
+  "uvicorn[standard]>=0.32.0,<1.0.0",
+  "pydantic>=2.9.0,<3.0.0",
+  "pydantic-settings>=2.6.0,<3.0.0",
+  "psycopg[binary,pool]>=3.2.0,<4.0.0",
+  "pandas>=2.2.0,<3.0.0",
+  "numpy>=2.1.0,<3.0.0",
+  "scikit-learn>=1.5.0,<2.0.0",
+  "prometheus-client>=0.21.0,<1.0.0",
+  "httpx>=0.28.0,<1.0.0",
+  "google-genai>=3.5.0",
+  "streamlit>=1.41.0,<2.0.0",
+  "plotly>=5.24.0,<6.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0,<9.0.0",
+  "ruff>=0.8.0,<1.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["backend*", "demo_services*", "streamlit_app*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend", "."]
+testpaths = ["backend/tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

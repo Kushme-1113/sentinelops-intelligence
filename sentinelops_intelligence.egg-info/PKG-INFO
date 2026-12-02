@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: sentinelops-intelligence
+Version: 1.0.0
+Summary: AI-powered application observability, ML anomaly detection, and incident intelligence platform
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: fastapi<1.0.0,>=0.115.0
+Requires-Dist: uvicorn[standard]<1.0.0,>=0.32.0
+Requires-Dist: pydantic<3.0.0,>=2.9.0
+Requires-Dist: pydantic-settings<3.0.0,>=2.6.0
+Requires-Dist: psycopg[binary,pool]<4.0.0,>=3.2.0
+Requires-Dist: pandas<3.0.0,>=2.2.0
+Requires-Dist: numpy<3.0.0,>=2.1.0
+Requires-Dist: scikit-learn<2.0.0,>=1.5.0
+Requires-Dist: prometheus-client<1.0.0,>=0.21.0
+Requires-Dist: httpx<1.0.0,>=0.28.0
+Requires-Dist: google-genai>=3.5.0
+Requires-Dist: streamlit<2.0.0,>=1.41.0
+Requires-Dist: plotly<6.0.0,>=5.24.0
+Provides-Extra: dev
+Requires-Dist: pytest<9.0.0,>=8.3.0; extra == "dev"
+Requires-Dist: ruff<1.0.0,>=0.8.0; extra == "dev"
+Dynamic: license-file
